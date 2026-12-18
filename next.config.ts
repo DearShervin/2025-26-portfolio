@@ -1,9 +1,9 @@
-import type {NextConfig} from 'next';
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   output: 'export',
-  basePath: '/studio',
-  assetPrefix: '/studio',
+  basePath: '/2025-26-portfolio',
+  assetPrefix: '/2025-26-portfolio/',
   typescript: {
     ignoreBuildErrors: true,
   },
